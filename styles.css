@@ -95,7 +95,7 @@ h1 em { color: #733c32; font-weight: 400; }
 }
 .club-card-panel[href]:hover { background: #ffefd1; border-color: #f1c981; }
 .club-card-panel:focus-visible { outline-color: #ffda93; }
-.club-card-panel > img { display: block; width: 100%; aspect-ratio: 3 / 2; max-height: 15rem; object-fit: contain; background: var(--plum-dark); border-bottom: 1px solid #a5835c; }
+.club-card-panel > img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; max-height: 15rem; object-fit: contain; background: var(--plum-dark); border-bottom: 1px solid #a5835c; }
 .club-card-copy { position: relative; padding: .8rem 2rem .85rem .85rem; }
 .club-card-copy h3 { margin: 0; color: var(--plum); font-size: clamp(1.23rem, 2vw, 1.85rem); line-height: 1.05; }
 .club-card-panel[href]:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
